@@ -9,14 +9,14 @@ Over time we hope to learn more to help continuously improve UML Designer.
 
 *How to enable/disable usage tracking ?*
 If you have the plugin installed, then on the first start of this Eclipse a dialog will pop up asking you to send anonymous usage statistics.
-!https://github.com/ObeoNetwork/UML-Modeling/blob/usage/plugins/org.obeonetwork.dsl.uml2.design.doc/doc/images/UMLDesignerUsageDialog.png?raw=true(UML Designer Usage Dialog)!
+!https://github.com/ObeoNetwork/UML-Modeling/blob/master/plugins/org.obeonetwork.dsl.uml2.design.doc/doc/images/UMLDesignerUsageDialog.png?raw=true(UML Designer Usage Dialog)!
 
 If you do not want to send anonymous usage statistics, click on _No_ button in dialog.
 If you close the dialog, no usage statistics will be collected but the dialog will ask again on next startup.
 If you just press _Yes_ then usage statistics for UML Designer is enabled.
 
 If you later on decide to not send statistics anymore or want to enable it, simply goto the _Preferences > Viewpoint > Usage_ Preferences.
-!https://github.com/ObeoNetwork/UML-Modeling/blob/usage/plugins/org.obeonetwork.dsl.uml2.design.doc/doc/images/UMLDesignerUsagePreferences.png?raw=true(UML Designer Usage Preferences)!
+!https://github.com/ObeoNetwork/UML-Modeling/blob/master/plugins/org.obeonetwork.dsl.uml2.design.doc/doc/images/UMLDesignerUsagePreferences.png?raw=true(UML Designer Usage Preferences)!
 
 *How it works ?*
 When the user has enabled reporting anonymous statistics the plugin uses Google Analytics to track data as though you visited a page under https://github.com/ObeoNetwork/UML-Modeling/wiki/usage/.
