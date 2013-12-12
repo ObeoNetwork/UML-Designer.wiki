@@ -2,15 +2,27 @@ _Before all, you must get this repository and open your terminal at the reposito
 
 # Update-sites / Bundles
 
-1. Build an update-site
+## **Build the UML Designer update-site**
+
 `mvn clean package`
+
 You will retrieve the update site in packaging/org.obeonetwork.dsl.uml2.update/target/org.obeonetwork.dsl.uml2.update-X.X.X-SNAPSHOT.zip
 or packaging/org.obeonetwork.dsl.uml2.update/target/repository
 
-2. Build an update-site and launch tests
+To do the same thing but with tests:
+
 `mvn clean verify`
 
-3. build a product
+## **build a product**
+We have a dedicated command for the product because it requires [SysML Designer](https://github.com/ObeoNetwork/SysML-Designer) that we could want to rebuild.
+
 `mvn clean package 
--f releng/org.obeonetwork.dsl.uml2.product.parent/pom.xml
--Duml-site=file:./packaging/org.obeonetwork.dsl.uml2.update/target/repository`
+-f releng/org.obeonetwork.dsl.uml2.product.parent/pom.xml`
+
+We can specify the previous UML Designer update-site:
+
+`... -Duml-site=file:./packaging/org.obeonetwork.dsl.uml2.update/target/repository`
+
+With the same logic, we can specify a custom Sysml Designer:
+
+`... -Dsysml-site=file:../SysML-Designer/packaging/org.obeonetwork.dsl.sysml.update/target/repository`
