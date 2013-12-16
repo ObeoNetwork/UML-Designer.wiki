@@ -48,3 +48,33 @@ This command build:
 >With the same logic, we can specify a custom Sysml Designer:
 >
 >`... -Dsysml-site=file:../SysML-Designer/packaging/org.obeonetwork.dsl.sysml.update/target/repository`
+
+## **Maven Tycho**
+
+Technically, we use Maven Tycho (0.19.0) to build these Eclipse artifacts.
+
+To reuse a maximum of properties and maven configurations, we have a hierarchy of parents.
+All UML designer plugins/features/update-sites refers to a dedicated parent:
+
+![Build product](https://github.com/ObeoNetwork/UML-Modeling/blob/sirius/plugins/org.obeonetwork.dsl.uml2.design.doc/doc/images/UMLDesignerMavenStructure.png?raw=true)
+
+For example, to add a new plugin org.obeonetwork.dsl.uml2.myplugin, add a
+
+    <module>${root-path}/plugins/org.obeonetwork.dsl.uml2.myplugin<module>
+
+in org.obeonetwork.dsl.uml2.parent and add a `pom.xml` in your plugin with the following header:
+
+    <project xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+        <modelVersion>4.0.0</modelVersion>
+        <parent>
+            <groupId>org.obeonetwork.dsl.uml2</groupId>
+            <artifactId>parent</artifactId>
+            <version>4.0.0-SNAPSHOT</version>
+           <relativePath>../../releng/org.obeonetwork.dsl.uml2.parent</relativePath>
+        </parent>
+        <artifactId>org.obeonetwork.dsl.uml2.myplugin</artifactId>
+        <packaging>eclipse-plugin</packaging>
+        ...
+    </project>
