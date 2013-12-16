@@ -1,8 +1,11 @@
 _Before all, you must get this repository and open your terminal at the repository root level with maven and Java available in your path._
 
 # Update-sites / Products
+![Build dependencies](https://github.com/ObeoNetwork/UML-Modeling/blob/sirius/plugins/org.obeonetwork.dsl.uml2.design.doc/doc/images/UMLDesignerDependencies.png?raw=true)
+In UML designer, we use target-platforms to define explicitly plugins and features available in the build context.
 
 ## **Build the UML Designer update-site**
+![Build plugins](https://github.com/ObeoNetwork/UML-Modeling/blob/sirius/plugins/org.obeonetwork.dsl.uml2.design.doc/doc/images/UMLDesignerBuildPlugins.png?raw=true)
 
 `mvn clean package`
 
@@ -12,7 +15,8 @@ To do the same thing but with tests:
 
 `mvn clean verify`
 
-## **build a product**
+## **Build a product**
+![Build product](https://github.com/ObeoNetwork/UML-Modeling/blob/sirius/plugins/org.obeonetwork.dsl.uml2.design.doc/doc/images/UMLDesignerBuildProduct.png?raw=true)
 We have a dedicated command for the product because it requires [SysML Designer](https://github.com/ObeoNetwork/SysML-Designer) that we could want to rebuild.
 
 `mvn clean package 
