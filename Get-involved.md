@@ -1,11 +1,11 @@
 ## How you can help
 UML Designer is an open source project and everyone is encouraged to get involved! There are lots of ways you can contribute:
-* join the [obeonetwork](https://github.com/ObeoNetwork/UML-Modeling/wiki/Get_involved#community-support)
+* join the [obeonetwork](https://github.com/ObeoNetwork/UML-Modeling/wiki/Get-involved#community-support)
 * find and [report](https://github.com/ObeoNetwork/UML-Modeling/issues) bugs
 * write tests for bugs
-* [improve the documentation](https://github.com/ObeoNetwork/UML-Modeling/wiki/Get_involved#contribute-to-documentation)
-* [add new features](https://github.com/ObeoNetwork/UML-Modeling/wiki/Get_involved#contribute-to-the-code)
-* [fix bugs](https://github.com/ObeoNetwork/UML-Modeling/wiki/Get_involved#contribute-to-the-code)
+* [improve the documentation](https://github.com/ObeoNetwork/UML-Modeling/wiki/Get-involved#contribute-to-documentation)
+* [add new features](https://github.com/ObeoNetwork/UML-Modeling/wiki/Get-involved#contribute-to-the-code)
+* [fix bugs](https://github.com/ObeoNetwork/UML-Modeling/wiki/Get-involved#contribute-to-the-code)
 * fill our [survey](http://bit.ly/UMLDesignerSurvey).
 
 ### Community support
