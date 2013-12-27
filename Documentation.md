@@ -1,3 +1,5 @@
+Found an error in this documentation? Please feel free to [contribute](https://github.com/ObeoNetwork/UML-Modeling/wiki/Get-involved#contribute-to-documentation). 
+
 ## Getting started
 After installing UML Designer, cheatsheets are available in your Eclipse installation which explain how to :
 * Create a new project
