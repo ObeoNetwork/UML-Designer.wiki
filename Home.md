@@ -4,4 +4,4 @@ These plugins are released under the EPL Open-Source License.
 
 * [Download](https://github.com/ObeoNetwork/UML-Modeling/wiki/Download)
 * [Documentation](https://github.com/ObeoNetwork/UML-Modeling/wiki/Documentation)
-* [Get involved](https://github.com/ObeoNetwork/UML-Modeling/wiki/Get_involved)
+* [Get involved](https://github.com/ObeoNetwork/UML-Modeling/wiki/Get-involved)
