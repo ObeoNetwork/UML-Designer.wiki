@@ -1,5 +1,5 @@
 ## Installation details
-The last version of UML Designer is available on the obeonetwork marketplace : 
+The last released version of UML Designer is available on the obeonetwork marketplace : 
 [http://marketplace.obeonetwork.com/module/uml/download](http://marketplace.obeonetwork.com/module/uml/download)
 
 ## Release notes
