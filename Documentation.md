@@ -1,9 +1,10 @@
 ## Getting started
 After installing UML Designer, cheatsheets are available in your Eclipse installation which explain how to :
-1. Create a new project
-2. Create a new diagram
-3. Import an existing model
-4. Start with the sample model
+* Create a new project
+* Create a new diagram
+* Import an existing model
+* Start with the sample model
+
 Open the [welcome page](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Fconcepts%2Fwelcome.htm) to get direct links to these cheatsheets.
 
 ## Detailed topics
